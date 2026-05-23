@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="login.css">
+  <title>Login Funcionário</title>
+
+  <!-- Ícones -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <div class="login-container">
+
+    <div class="topo-login">
+
+      <div class="icone">
+        <i class="fa-solid fa-right-to-bracket"></i>
+      </div>
+
+      <div class="titulo">
+        <h1>Login Colaborador</h1>
+        <p>Acesse o sistema</p>
+      </div>
+
+    </div>
+
+    <form id="loginForm">
+
+      <div class="input-box">
+        <label>E-mail</label>
+        <input 
+          type="email" id="email" 
+          placeholder="colaborador@email.com"
+          required
+        >
+      </div>
+
+      <div class="input-box">
+        <label>Senha</label>
+        <input 
+          type="password" id="senha"
+          placeholder="••••••••"
+          required
+        >
+      </div>
+
+      <button type="submit">
+        <a href="dash.html">Entrar</a>
+      </button>
+
+      <p id="mensagem"></p>
+
+    </form>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

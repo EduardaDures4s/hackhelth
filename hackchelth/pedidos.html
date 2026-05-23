@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedidos</title>
+  <link rel="stylesheet" href="hospital.css">
+</head>
+<body>
+
+<header class="topo">
+  <h1 class="logo">amamanta<span>.me</span></h1>
+  <p>Sistema de Gestão do Banco de Leite Humano</p>
+  <a href="#">FAQ</a>
+</header>
+
+<section class="titulo-pagina">
+  <div class="icone-box">🏥</div>
+
+  <div>
+    <h2>Pedido Hospital</h2>
+    <p>Preencha todas as etapas para concluir</p>
+  </div>
+</section>
+
+<section class="form-box">
+
+  <h3>2. Pedidos</h3>
+
+  <div class="linha">
+
+    <div class="campo">
+      <label>NR do paciente*</label>
+      <input type="text">
+    </div>
+
+    <div class="campo">
+      <label>Tipo de leite</label>
+      <input type="text">
+    </div>
+
+    <div class="campo">
+      <label>Quantidade</label>
+      <input type="text">
+    </div>
+
+  </div>
+
+  <button class="btn">+ Adicionar ao pedido</button>
+
+  <div class="lista">
+    Nenhum item adicionado ao pedido ainda
+  </div>
+
+  <div class="botoes">
+    <button class="btn-cinza" onclick="window.location.href='cadastro.html'">
+      Anterior
+    </button>
+
+    <button class="btn" onclick="window.location.href= finalizar.html">
+      <a href="finaliza.html">Próximo</a>
+    </button>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

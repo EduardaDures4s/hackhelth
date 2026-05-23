@@ -1,0 +1,79 @@
+.btn-primary{
+    margin-left: 19px;
+}
+.text-center {
+    text-align: center;
+}
+
+.bg-danger{
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;  
+  justify-content: center; 
+}
+#meuGraficoPizza {
+  max-width: 35%;   
+  margin-left: 10px;
+}
+
+.card-info {
+  width: 200px;     
+  height: 70px;    
+  text-align: center;
+  display: flex;
+  position: relative;
+  bottom: 570px;   
+}
+.col-md-6.cards-col {
+  margin-top: -20px; 
+
+}
+
+#color1{
+    background-color: #E91E63 !important;
+
+}
+#calen{
+
+    max-width:19% !important;
+
+     display: flex;
+  position: relative;
+  bottom: 990px; 
+  margin-left: 65%;  
+ 
+}
+
+
+#c1{
+    background-color: #E91E63;
+}
+
+#hj{
+
+    
+    max-width:19% !important;
+
+     display: flex;
+  position: relative;
+  bottom: 990px; 
+  margin-left: 65%;  
+  color: #E91E63;
+
+}
+
+#vl{
+margin-right: 20px !important;
+}
+
+#vl{
+  margin-top: 0 !important;
+  
+     display: flex;
+  position: relative;
+  bottom: 50px; 
+  max-width: fit-content;
+ 
+ 
+}

@@ -1,0 +1,193 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: #f5f7fb;
+  color: #111827;
+}
+
+/* TOPO */
+header{
+  width: 100%;
+  height: 80px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+img{
+    height: 200px;
+    margin-left: 260px;
+}
+
+    .logo-icon{
+    width: 100px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    margin-left: auto;
+    margin-right: 250px;
+    }
+
+    .p{
+    margin-left: 200px;
+    }
+
+.logo-text h2{
+  font-size: 30px;
+}
+
+.logo-text p{
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.faq{
+  color: #2563eb;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* CONTEÚDO */
+main{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.title{
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title h1{
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.title p{
+  color: #6b7280;
+  font-size: 18px;
+}
+
+/* CARDS */
+.cards{
+  width: 100%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.card{
+  background: white;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+}
+
+.icon{
+  width: 65px;
+  height: 65px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.pink{
+  background: linear-gradient(135deg, #ff4da6, #ff0066);
+}
+
+.blue{
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+}
+
+.purple{
+  background: linear-gradient(135deg, #9333ea, #6366f1);
+}
+
+.green{
+  background: linear-gradient(135deg, #10b981, #14b8a6);
+}
+
+.card h2{
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.card p{
+  color: #4b5563;
+  margin-bottom: 25px;
+  line-height: 1.6;
+  font-size: 20px;
+}
+
+.card a{
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.pink-link{
+  color: #ff0066;
+}
+
+.blue-link{
+  color: #2563eb;
+}
+
+.purple-link{
+  color: #7c3aed;
+}
+
+.green-link{
+  color: #10b981;
+}
+
+/* RESPONSIVO */
+@media(max-width: 768px){
+
+  header{
+    padding: 0 20px;
+  }
+
+  .title h1{
+    font-size: 32px;
+  }
+
+  .cards{
+    grid-template-columns: 1fr;
+  }
+
+  .card h2{
+    font-size: 28px;
+  }
+}
